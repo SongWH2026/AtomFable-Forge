@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Segoe UI", system-ui, sans-serif;
+  --color-genesis-950: #0a0e17;
+  --color-genesis-900: #111827;
+  --color-genesis-800: #1e293b;
+  --color-genesis-accent: #22d3ee;
+  --color-genesis-muted: #94a3b8;
+}

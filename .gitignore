@@ -1,0 +1,44 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Genesis Core
+.venv
+__pycache__/
+*.py[cod]
+.env
+.env.*
+
+src-tauri/target
+src-tauri/capabilities/sandbox-fs.json
+
+# 沙箱运行时数据（含 LLM 密钥、快照、AI 生成物）
+app_sandbox/genesis_probe.txt
+app_sandbox/.genesis/
+app_sandbox/evolved/
+app_sandbox/modules/*.py
+!app_sandbox/modules/.gitkeep
+
+# 本地 IDE / Cursor（可选）
+.cursor/

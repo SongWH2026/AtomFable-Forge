@@ -1,0 +1,2 @@
+# build.rs 生成的 capability；避免 tauri dev 监听后触发无限重编译
+capabilities/sandbox-fs.json
